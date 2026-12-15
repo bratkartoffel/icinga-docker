@@ -1,4 +1,4 @@
-FROM docker.io/icinga/icinga2:latest@sha256:2748b8d8166435f3419de68b704d5eac7671e74d97f7dea6ffa1f04738c74902
+FROM docker.io/icinga/icinga2:latest@sha256:94b11e723bc5570e9214dac6d24f2a63b77172c848b202df226678125a18cfd5
 
 USER root
 
